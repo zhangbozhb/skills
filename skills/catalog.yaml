@@ -9,7 +9,7 @@ domains:
     description: 维护复杂任务的目标、状态、节点和验证闭环。
   communication:
     label: 沟通表达
-    description: 面向具体对象重组短消息和口头话术。
+    description: 面向具体读者撰写和改进短消息、口头话术与正式报告。
   research:
     label: 研究与学习
     description: 在受控时间和证据预算内建立领域认知。
@@ -94,6 +94,18 @@ skills:
     summary: 根据事实要点、沟通对象、场景和目的起草或改写短消息与口头话术。
     uses: []
     routes_to: []
+
+  - name: report-writing
+    path: report-writing/SKILL.md
+    domain: communication
+    role: specialist
+    invocation:
+      user: true
+      model: true
+    summary: 基于用户材料及协作补充的信息撰写和审阅总结、技术分享及技术方案规划，并借鉴参考稿的有效写法。
+    uses: []
+    routes_to:
+      - skill-optimizer
 
   - name: agent-harness-review
     path: agent-harness-review/SKILL.md
